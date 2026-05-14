@@ -56,9 +56,11 @@ Most "ChatGPT clone" repos hard-code their API key, ship monolithic widgets, and
 
 ## 📺 60-second demo
 
-[![Watch Lumen in action](docs/screenshots/streaming.jpg)](https://youtu.be/BduzQxAgLu4)
+<a href="https://youtu.be/BduzQxAgLu4">
+  <img src="docs/screenshots/streaming.jpg" alt="Watch the demo" width="380" />
+</a>
 
-*Click the image above to watch Lumen streaming a Gemini response in real time.*
+*Click to watch Lumen streaming a Gemini response in real time.*
 
 ## 🎬 Screenshots
 
